@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CT CONSULTING S.R.L.</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            color: #fff;
+            background-color: #121212;
+            line-height: 1.6;
+        }
+
+        section {
+            height: 100vh;
+            padding: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            text-align: center;
+        }
+
+        h1, h2 {
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+
+        h3 {
+            font-size: 2em;
+            margin-top: 20px;
+        }
+
+        p {
+            font-size: 1.5em;
+            max-width: 1000px;
+            margin: 10px auto;
+        }
+
+        .btn {
+            margin-top: 30px;
+            padding: 15px 30px;
+            background-color: #007BFF;
+            color: #fff;
+            font-size: 1.3em;
+            border: none;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: background-color 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #0056b3;
+        }
+
+        .hero {
+            background: url('https://images.unsplash.com/photo-1655474396177-e727349f44dc?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') no-repeat center center/cover;
+            position: relative;
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.6);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .services, .advantages, .process {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .services div, .advantages div, .process div {
+            background-color: #1e1e1e;
+            padding: 30px;
+            border-radius: 10px;
+            flex: 1 1 30%;
+            min-width: 280px;
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .contact-section {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .contact-section img {
+            width: 350px;
+            height: 350px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        a {
+            color: #00bfff;
+            text-decoration: none;
+        }
+
+        @media(max-width: 768px) {
+            h1, h2 {
+                font-size: 2em;
+            }
+
+            .services, .advantages, .process, .contact-section {
+                flex-direction: column;
+            }
+
+            .contact-section img {
+                width: 200px;
+                height: 200px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- 1. Hero Section -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>CT CONSULTING S.R.L.</h1>
+        <p>Impulsamos negocios en Argentina y Latinoamérica a través de estrategias personalizadas en consultoría empresarial, ecommerce y marketing. Nuestro compromiso es tu crecimiento sostenible y rentable.</p>
+        <a href="#contacto" class="btn">Contáctanos</a>
+    </div>
+</section>
+
+<!-- 2. About Us -->
+<section>
+    <h2>¿Quiénes Somos?</h2>
+    <p>En CT CONSULTING S.R.L. ayudamos a empresas de todos los tamaños a superar desafíos operativos, escalar digitalmente y posicionarse en mercados competitivos. Nuestro equipo combina experiencia internacional con un conocimiento profundo del mercado argentino.</p>
+    <p>Creemos en soluciones prácticas, comunicación clara y resultados medibles. Ya sea que estés comenzando o buscando escalar, estamos para acompañarte en cada paso.</p>
+</section>
+
+<!-- 3. Services -->
+<section>
+    <h2>Lo Que Hacemos</h2>
+    <div class="services">
+        <div>
+            <h3>Consultoría Empresarial</h3>
+            <p>Diagnóstico integral de tu empresa, optimización de procesos y estrategias de crecimiento adaptadas al contexto argentino y regional.</p>
+        </div>
+        <div>
+            <h3>Consultoría en Ecommerce</h3>
+            <p>Diseñamos modelos de venta online eficientes, desde la plataforma hasta la logística, para maximizar tus ingresos digitales.</p>
+        </div>
+        <div>
+            <h3>Consultoría en Marketing</h3>
+            <p>Campañas digitales, posicionamiento de marca y automatización de marketing orientadas a resultados reales y clientes fidelizados.</p>
+        </div>
+    </div>
+</section>
+
+<!-- 4. Advantages -->
+<section>
+    <h2>¿Por Qué Elegirnos?</h2>
+    <div class="advantages">
+        <div>
+            <h3>Experiencia Local + Visión Global</h3>
+            <p>Conocemos el mercado argentino y aplicamos las mejores prácticas internacionales para que tu negocio compita al más alto nivel.</p>
+        </div>
+        <div>
+            <h3>Soluciones Personalizadas</h3>
+            <p>No usamos plantillas: cada estrategia es adaptada a tus objetivos, recursos y etapa de crecimiento.</p>
+        </div>
+        <div>
+            <h3>Enfoque en Resultados</h3>
+            <p>Medimos el éxito por tus resultados. Nos involucramos como socios estratégicos, no solo como consultores.</p>
+        </div>
+    </div>
+</section>
+
+<!-- 5. Our Process -->
+<section>
+    <h2>¿Cómo Trabajamos?</h2>
+    <div class="process">
+        <div>
+            <h3>1. Diagnóstico</h3>
+            <p>Analizamos tu situación actual, detectamos oportunidades y puntos críticos.</p>
+        </div>
+        <div>
+            <h3>2. Estrategia</h3>
+            <p>Diseñamos un plan de acción concreto con metas claras y tiempos definidos.</p>
+        </div>
+        <div>
+            <h3>3. Implementación</h3>
+            <p>Acompañamos la ejecución y hacemos ajustes para asegurar el impacto deseado.</p>
+        </div>
+    </div>
+</section>
+
+<!-- 6. Contact Form Phrases -->
+<section>
+    <h2>¿Listo para comenzar?</h2>
+    <div class="contact-form">
+        <p>Déjanos tu mensaje y te responderemos en menos de 24 horas.</p>
+        <p>Contanos en qué etapa se encuentra tu negocio y cómo creés que podemos ayudarte.</p>
+        <p>¿Preferís agendar una videollamada? También lo podemos coordinar por email.</p>
+    </div>
+</section>
+
+<!-- 7. Contact Section -->
+<section id="contacto">
+    <h2>Hablemos</h2>
+    <div class="contact-section">
+        <div>
+            <p>Estamos listos para ayudarte a transformar tu negocio. Escribinos por correo o coordinemos una reunión.</p>
+            <p><strong>Dirección:</strong> Av De Los Incas 3156 Piso 6, Dpto:A, Ciudad de Buenos Aires, 1426</p>
+            <p><strong>Email:</strong> <a href="mailto:info@ctconsulting.agency">info@ctconsulting.agency</a></p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1526554850534-7c78330d5f90?q=80&w=1169&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Equipo CT Consulting">
+    </div>
+</section>
+
+</body>
+</html>
